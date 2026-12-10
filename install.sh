@@ -9,7 +9,7 @@ set -eu
 RAW="https://raw.githubusercontent.com/eduardoborges/draculinho/main/themes"
 HERE="$(cd "$(dirname "$0")" 2>/dev/null && pwd || pwd)"
 CFG="${XDG_CONFIG_HOME:-$HOME/.config}"
-APPS="vscode zed ghostty herdr claude-code grok chrome opencode lazygit lazydocker xcode android-studio slack luvus btop druk spotifast wallpaper"
+APPS="vscode zed ghostty rex herdr claude-code grok chrome opencode lazygit lazydocker xcode android-studio slack luvus btop druk spotifast wallpaper"
 
 # theme <app> <file>: prints the local path of a theme file, downloading it when there is no checkout.
 theme() {
@@ -51,6 +51,18 @@ install_ghostty() {
     printf 'theme = draculinho\n' >> "$conf"
   fi
   say "theme = draculinho set in $conf. Reload Ghostty (cmd+shift+, on macOS)."
+}
+
+# Rex names an imported theme after the file, so the copy has to be called Draculinho.
+install_rex() {
+  dir="$CFG/rex/themes"
+  mkdir -p "$dir"
+  cp "$(theme rex Draculinho)" "$dir/Draculinho"
+  if command -v rex >/dev/null 2>&1 && rex --autostart=false do client.theme.import path="$dir/Draculinho" >/dev/null 2>&1; then
+    say "imported and selected in Rex."
+  else
+    say "copied to $dir/. In Rex, open Settings > Themes > Import Theme, press cmd+shift+g and paste that path."
+  fi
 }
 
 install_herdr() {

@@ -24,6 +24,7 @@ Dracula, a few shades darker. Made for ligature fonts and italics.
 | VS Code, Cursor, VSCodium | Search for **Draculinho** in the extensions panel, or [`ext install eduardoborges.draculinho`](https://marketplace.visualstudio.com/items?itemName=eduardoborges.draculinho) |
 | Zed | `sh install.sh zed` |
 | Ghostty | `sh install.sh ghostty` |
+| Rex | `sh install.sh rex` |
 | Herdr | `sh install.sh herdr` |
 | Claude Code | `sh install.sh claude-code` |
 | Grok Build | `sh install.sh grok`, on top of the Ghostty theme |
@@ -51,6 +52,8 @@ curl -fsSL https://raw.githubusercontent.com/eduardoborges/draculinho/main/insta
 **Zed.** Copy [`themes/zed/draculinho.json`](./themes/zed/draculinho.json) to `~/.config/zed/themes/` and set `"theme": { "mode": "dark", "dark": "Draculinho" }` in your settings.
 
 **Ghostty.** Copy [`themes/ghostty/draculinho`](./themes/ghostty/draculinho) to `~/.config/ghostty/themes/`, add `theme = draculinho` to your config and reload (cmd+shift+, on macOS).
+
+**Rex.** Rex builds its interface colors from the terminal theme, and its accent comes from the cursor, so this theme draws the cursor in purple. It also sets `palette-generate`, so colors 16 to 255 follow the palette. In Rex, open Settings > Themes > Import Theme and pick [`themes/rex/Draculinho`](./themes/rex/Draculinho). Rex names the theme after the file, so keep the file name. Leave Use extended theme palette on in Settings > Themes, or Rex uses xterm's colors for 16 to 255.
 
 **Herdr.** Herdr has no theme files, only overrides on top of a built-in theme. Paste the contents of [`themes/herdr/draculinho.toml`](./themes/herdr/draculinho.toml) into `~/.config/herdr/config.toml` and run `herdr server reload-config`.
 
@@ -92,7 +95,7 @@ Draculinho keeps Dracula's hues and drops the background from `#282A36` to `#1E1
 <img src="./assets/preview-terminal.png" width="760" alt="Ghostty running Draculinho" />
 </div>
 
-Ghostty and Zed's terminal share the same sixteen ANSI colors. Herdr gets `[theme.custom]` overrides on its built-in Dracula. Claude Code gets the palette across the prompt, diffs and status colors, with the working spinner in orange. Grok Build reads them straight from the terminal.
+Ghostty and Zed's terminal share the same sixteen ANSI colors. Rex uses them too, with a purple accent. Herdr gets `[theme.custom]` overrides on its built-in Dracula. Claude Code gets the palette across the prompt, diffs and status colors, with the working spinner in orange. Grok Build reads them straight from the terminal.
 
 ## CSS
 
