@@ -1,3 +1,10 @@
+# [1.12.0](https://github.com/eduardoborges/draculinho/compare/1.11.1...1.12.0) (2026-12-10)
+
+
+### Features
+
+* **rex:** add a Rex theme ([9057c4a](https://github.com/eduardoborges/draculinho/commit/9057c4a9c703f61b4b2e95c0794dec401afdb9f6))
+
 ## [1.11.1](https://github.com/eduardoborges/draculinho/compare/1.11.0...1.11.1) (2026-11-10)
 
 
