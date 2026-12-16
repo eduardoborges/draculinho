@@ -1,3 +1,10 @@
+# [1.13.0](https://github.com/eduardoborges/draculinho/compare/1.12.0...1.13.0) (2026-12-16)
+
+
+### Features
+
+* **hunk:** add a Hunk theme ([afbb426](https://github.com/eduardoborges/draculinho/commit/afbb426befb91edaa3a58475b4f3c380e777ea71)), closes [#rrggbb](https://github.com/eduardoborges/draculinho/issues/rrggbb)
+
 # [1.12.0](https://github.com/eduardoborges/draculinho/compare/1.11.1...1.12.0) (2026-12-10)
 
 
